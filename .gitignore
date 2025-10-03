@@ -52,3 +52,20 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+
+######################################
+
+#TodoList : 
+
+##### Api #####
+TodoList/src/TodoList.Api/obj
+
+#### Blazor ####
+TodoList/src/TodoList.Blazor/obj
+TodoList/src/TodoList.Blazor/bin
+TodoList/src/TodoList.Blazor/node_modules
+
+#### Shared ####
+TodoList/src/TodoList.Shared/obj
+
